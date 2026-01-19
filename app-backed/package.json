@@ -34,7 +34,7 @@
 		"puppeteer-extra": "^3.3.6",
 		"puppeteer-extra-plugin-stealth": "^2.11.2",
 		"readability": "^0.1.0",
-		"undici": "^7.4.0",
+		"undici": "^7.18.2",
 		"youtube-caption-extractor": "^1.4.3",
 		"youtube-captions-scraper": "^2.0.3",
 		"youtube-transcript": "^1.2.1",
